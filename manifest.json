@@ -1,0 +1,14 @@
+{
+  "name": "Marshmallow Planet",
+  "short_name": "Marshmallow",
+  "description": "7-planet kids arcade kart side-scroller with rocket boost jumps and zero ads or tracking.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
